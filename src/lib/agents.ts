@@ -111,7 +111,6 @@ export function createAgent() {
         baseURL: process.env.LLM_BASE_URL || "https://api.groq.com/openai/v1",
         },
         modelId: process.env.LLM_MODEL_ID || "meta-llama/llama-4-scout-17b-16e-instruct",
-        temperature: 0.7,
         maxTokens: 4096,
     });
 
